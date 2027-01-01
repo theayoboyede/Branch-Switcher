@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Branch Switcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Branch Switcher</h1>
+    <button id="refresh" type="button">Refresh</button>
+  </header>
+
+  <fieldset id="modes">
+    <legend>Send video to</legend>
+    <label><input type="radio" name="mode" value="led" checked><span>LED (2nd screen)</span></label>
+    <label><input type="radio" name="mode" value="here"><span>This screen</span></label>
+    <label><input type="radio" name="mode" value="all"><span>Everyone</span></label>
+  </fieldset>
+
+  <p id="status" role="status">Connecting to Zoom…</p>
+
+  <button id="gallery" type="button" disabled>0 · Back to gallery</button>
+  <ul id="list"></ul>
+  <button id="edit" type="button" disabled>Choose which names show</button>
+
+  <script src="https://appssdk.zoom.us/sdk.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
